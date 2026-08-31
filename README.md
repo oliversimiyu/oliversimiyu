@@ -105,24 +105,6 @@ SQL          ████████████░░░░░░   70%
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Oliver's GitHub stats](https://github-readme-stats.vercel.app/api?username=oliversimiyu&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=oliversimiyu&layout=compact&theme=radical&hide_border=true&langs_count=8)
-
-[![Oliver's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=oliversimiyu&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-### 🏆 GitHub Profile Trophy
-[![trophy](https://github-profile-trophy.vercel.app/?username=oliversimiyu&theme=radical&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-### 📈 Contribution Statistics
-![](https://github-contributor-stats.vercel.app/api?username=oliversimiyu&limit=5&theme=radical&combine_all_yearly_contributions=true)
-
-</div>
-
 ## 🌟 Featured Projects
 - [smart-home-automation](https://github.com/oliversimiyu/smart-home-automation) - Python-based smart home automation system
 - [vue-chat-app](https://github.com/oliversimiyu/vue-chat-app) - Real-time chat application built with Vue.js
