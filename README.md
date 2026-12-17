@@ -2,7 +2,7 @@
 
 # Oliver Simiyu
 
-<a href="https://github.com/oliversimiyu?tab=repositories"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2EA06B&center=true&vCenter=true&width=560&height=40&lines=Full-stack+web+%26+mobile+developer;Payments%2C+lending+and+insurance+systems;.NET+%C2%B7+Django+%C2%B7+Laravel+%C2%B7+React" alt="Full-stack web and mobile developer" /></a>
+<a href="https://github.com/oliversimiyu?tab=repositories"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2EA06B&center=true&vCenter=true&width=560&height=40&lines=Full-stack+web+%26+mobile+developer;Payments%2C+lending+and+insurance+systems;Vue+%C2%B7+Nuxt+%C2%B7+Laravel+%C2%B7+NestJS" alt="Full-stack web and mobile developer" /></a>
 
 Software engineer in Nairobi, Kenya, working at [@Demulla-IT](https://github.com/Demulla-IT)
 
@@ -16,8 +16,10 @@ Software engineer in Nairobi, Kenya, working at [@Demulla-IT](https://github.com
 
 I build web and mobile applications from the database to the interface. Much of my public work deals with money and records: point of sale with M-Pesa, loan management, insurance over USSD, and fraud detection on medical claims.
 
-- **Backend:** REST APIs and business systems with Django, Laravel and ASP.NET Core
-- **Frontend and mobile:** React, TypeScript, Vue and React Native
+- **Most of my current work:** Vue and Nuxt frontends on Laravel APIs
+- **TypeScript projects:** React, Next.js, NestJS and Express, usually with PostgreSQL
+- **Mobile:** Flutter and React Native
+- **Also:** Django and ASP.NET Core services
 - **Exploring:** machine learning and microservices
 - **Open to:** collaborations and new opportunities
 
@@ -55,9 +57,9 @@ I build web and mobile applications from the database to the interface. Much of 
       <p><code>React Native</code> <code>Expo</code> <code>BLE</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/oliversimiyu/smart-door-system">Smart Door System</a></h3>
-      <p>Recognises a visitor's face, decides whether to open the door, and logs each attempt to Firebase.</p>
-      <p><code>Python</code> <code>OpenCV</code> <code>Firebase</code></p>
+      <h3><a href="https://github.com/oliversimiyu/loan-management-system">Loan Management System</a></h3>
+      <p>Loan records for a microfinance lender, with per-user access, filtering by status and date, and soft deletes.</p>
+      <p><code>Laravel</code> <code>Blade</code> <code>Tailwind CSS</code></p>
     </td>
   </tr>
 </table>
@@ -66,13 +68,32 @@ I build web and mobile applications from the database to the interface. Much of 
 
 ## Tech stack
 
-| | |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,cs,ts,js,php,java" height="40" alt="Python, C#, TypeScript, JavaScript, PHP, Java" /> |
-| **Frontend and mobile** | <img src="https://skillicons.dev/icons?i=react,vue,tailwind,bootstrap,flutter" height="40" alt="React, Vue, Tailwind CSS, Bootstrap, Flutter" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet,django,laravel,nodejs,spring" height="40" alt=".NET, Django, Laravel, Node.js, Spring" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" height="40" alt="PostgreSQL, MySQL, MongoDB, Redis, Firebase" /> |
-| **Cloud and tools** | <img src="https://skillicons.dev/icons?i=azure,aws,docker,githubactions,git,postman" height="40" alt="Azure, AWS, Docker, GitHub Actions, Git, Postman" /> |
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,php,js,py,cs,dart" height="40" alt="TypeScript, PHP, JavaScript, Python, C#, Dart" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,pinia,tailwind" height="40" alt="Vue, Nuxt, React, Next.js, Pinia, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,nestjs,nodejs,express,django,dotnet" height="40" alt="Laravel, NestJS, Node.js, Express, Django, .NET" /></td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,react" height="40" alt="Flutter, React Native" /></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma" height="40" alt="PostgreSQL, MySQL, Redis, Prisma" /></td>
+  </tr>
+  <tr>
+    <td><b>Testing and delivery</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vitest,docker,githubactions,azure,git,postman" height="40" alt="Vitest, Docker, GitHub Actions, Azure, Git, Postman" /></td>
+  </tr>
+</table>
 
 <div align="center">
 
