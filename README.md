@@ -2,7 +2,7 @@
 
 ## Hello Fellow Developers!!
 
-I'm Oliver, a passionate Developer from Kenya. I love the collaborative and open-source nature of the development community, and I'm excited to share my projects and contributions on GitHub. My goal is to not only continue learning and growing as a developer but also to contribute to and learn from the amazing projects and people in the GitHub community.
+I'm Oliver, a software engineer from Nairobi, Kenya, working at [@Demulla-IT](https://github.com/Demulla-IT). I build web and mobile applications, and much of my public work is around payments, lending and insurance. I enjoy the collaborative, open-source side of development, and I'm here to share what I build and learn from others.
 
 Feel free to check out my repositories and connect with me on GitHub. I'm always open to new opportunities and collaborations, so don't hesitate to reach out!
 
@@ -23,33 +23,30 @@ Feel free to check out my repositories and connect with me on GitHub. I'm always
 
 | Project | Issues | Open PRs | Closed PRs |
 |---------|--------|-----------|------------|
-| [smart-home-automation](https://github.com/oliversimiyu/smart-home-automation) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/smart-home-automation) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/smart-home-automation) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/smart-home-automation) |
-| [vue-chat-app](https://github.com/oliversimiyu/vue-chat-app) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/vue-chat-app) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/vue-chat-app) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/vue-chat-app) |
-| [smart-door-system](https://github.com/oliversimiyu/smart-door-system) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/smart-door-system) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/smart-door-system) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/smart-door-system) |
+| [pos-system](https://github.com/oliversimiyu/pos-system) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/pos-system) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/pos-system) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/pos-system) |
+| [ussd-service](https://github.com/oliversimiyu/ussd-service) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/ussd-service) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/ussd-service) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/ussd-service) |
+| [loan-management-system](https://github.com/oliversimiyu/loan-management-system) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/loan-management-system) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/loan-management-system) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/loan-management-system) |
 
-[Click here](https://github.com/oliversimiyu?tab=repositories) to view my other projects.
+[View all my repositories](https://github.com/oliversimiyu?tab=repositories)
 
 ## 🚀 About Me
-I'm a passionate Developer with expertise in building robust web applications. My experience spans:
+I'm a full-stack developer building web and mobile applications. My experience spans:
 
 - 🎨 **Frontend:** Crafting responsive and intuitive user interfaces using Vue, Nuxt, React, Next.js and Tailwind CSS
 - 💻 **Backend:** Developing scalable server-side applications with Laravel, NestJS, Express, Django and ASP.NET Core
 - 📱 **Mobile:** Building cross-platform apps with Flutter and React Native
-- 🔌 **API Development:** Creating and integrating RESTful APIs for seamless data flow
+- 🔌 **API Development:** Creating and integrating RESTful APIs, including M-Pesa and Airtel Money payments
 - 📊 **Database Management:** Working with PostgreSQL, MySQL and Redis
 - ☁️ **DevOps:** Docker containerization, GitHub Actions and Azure
 
-Currently focused on creating impactful web applications and expanding my knowledge in machine learning.
+Currently working mostly with Vue, Nuxt and Laravel, and expanding my knowledge in machine learning.
 
 ## 💻 Programming Languages
 
 ```text
-Python       ███████████████░░░   85%
-JavaScript   ██████████████░░░░   80%
-PHP          ████████████░░░░░░   70%
-Java         ███████████░░░░░░░   65%
-HTML/CSS     ███████████████░░░   85%
-SQL          ████████████░░░░░░   70%
+Main       TypeScript, JavaScript, PHP
+Regular    Python, SQL, HTML/CSS
+Also use   Dart, C#
 ```
 
 ### Daily Development Tools & Practices
@@ -59,7 +56,7 @@ SQL          ████████████░░░░░░   70%
 - 🗄️ Database: PostgreSQL, MySQL, Redis
 - ☁️ Cloud: Azure
 - 🧪 Testing: Vitest, Playwright, PHPUnit
-- 🔧 Tools: Postman, DBeaver, npm/yarn
+- 🔧 Tools: Postman, DBeaver, npm, Composer
 
 ## 🛠️ Skills & Technologies
 
@@ -122,9 +119,11 @@ SQL          ████████████░░░░░░   70%
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliver-simiyu-737853271/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oliverwafula2020@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oliversimiyu)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/its_simiyu1)
 
 ## 🎯 Current Focus
-- Advancing my skills in Django and React development
+- Building business systems with Vue, Nuxt and Laravel
+- Going deeper into TypeScript backends with NestJS
 - Learning and implementing microservices architecture
 - Contributing to open-source projects
 - Exploring machine learning and AI applications
