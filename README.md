@@ -1,128 +1,85 @@
-# 👋 Hi there, I'm Oliver Simiyu
+<div align="center">
 
-## Hello Fellow Developers!!
+# Oliver Simiyu
 
-I'm Oliver, a passionate Developer from Kenya. I love the collaborative and open-source nature of the development community, and I'm excited to share my projects and contributions on GitHub. My goal is to not only continue learning and growing as a developer but also to contribute to and learn from the amazing projects and people in the GitHub community.
+<a href="https://github.com/oliversimiyu?tab=repositories"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=2EA06B&center=true&vCenter=true&width=560&height=40&lines=Full-stack+web+%26+mobile+developer;Payments%2C+lending+and+insurance+systems;.NET+%C2%B7+Django+%C2%B7+Laravel+%C2%B7+React" alt="Full-stack web and mobile developer" /></a>
 
-Feel free to check out my repositories and connect with me on GitHub. I'm always open to new opportunities and collaborations, so don't hesitate to reach out!
+Software engineer in Nairobi, Kenya, working at [@Demulla-IT](https://github.com/Demulla-IT)
 
-![Profile Views](https://komarev.com/ghpvc/?username=oliversimiyu&color=brightgreen&style=flat&label=Profile+Views)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/oliversimiyu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F6F4A?style=for-the-badge)](https://www.linkedin.com/in/oliver-simiyu-737853271/)
+[![Email](https://img.shields.io/badge/Email-1F6F4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oliverwafula2020@gmail.com)
+[![X](https://img.shields.io/badge/its__simiyu1-1F6F4A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/its_simiyu1)
 
-## ☕ Support
+</div>
 
-<a href="https://www.buymeacoffee.com/oliver1350" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+## About me
 
-## 📝 Favorite Quote
+I build web and mobile applications from the database to the interface. Much of my public work deals with money and records: point of sale with M-Pesa, loan management, insurance over USSD, and fraud detection on medical claims.
 
-> *"This is one more piece of advice I have for you: don't get impatient. Even if things are so tangled up you can't do anything, don't get desperate or blow a fuse and start yanking on one particular thread before it's ready to come undone. You have to realize it's going to be a long process and that you'll work on things slowly, one at a time."*
->
-> — Haruki Murakami, Norwegian Wood
+- **Backend:** REST APIs and business systems with Django, Laravel and ASP.NET Core
+- **Frontend and mobile:** React, TypeScript, Vue and React Native
+- **Exploring:** machine learning and microservices
+- **Open to:** collaborations and new opportunities
 
-## 📊 Project Status
+## Featured projects
 
-| Project | Issues | Open PRs | Closed PRs |
-|---------|--------|-----------|------------|
-| [smart-home-automation](https://github.com/oliversimiyu/smart-home-automation) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/smart-home-automation) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/smart-home-automation) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/smart-home-automation) |
-| [vue-chat-app](https://github.com/oliversimiyu/vue-chat-app) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/vue-chat-app) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/vue-chat-app) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/vue-chat-app) |
-| [smart-door-system](https://github.com/oliversimiyu/smart-door-system) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/smart-door-system) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/smart-door-system) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/smart-door-system) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/oliversimiyu/pos-system">POS System</a></h3>
+      <p>Point of sale with barcode scanning, stock tracking and sales reports. Takes cash, M-Pesa STK Push, Airtel Money and card.</p>
+      <p><code>React</code> <code>Django</code> <code>M-Pesa Daraja</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/oliversimiyu/ussd-service">USSD Insurance Service</a></h3>
+      <p>Buy a policy, pay premiums and submit claims from a USSD menu, with no smartphone needed.</p>
+      <p><code>C#</code> <code>ASP.NET Core 8</code> <code>Docker</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/oliversimiyu/medical-machinelearning">Medical Fraud Detection</a></h3>
+      <p>Research comparing baseline, SMOTE and graph neural network models on insurance claims. Has a <a href="https://github.com/oliversimiyu/medical-frontend">React dashboard</a> for investigators.</p>
+      <p><code>Python</code> <code>Jupyter</code> <code>GNN</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/oliversimiyu/support-defmis">Support Chat Platform</a></h3>
+      <p>Real-time customer support chat with an embeddable website widget, automated replies and an admin dashboard.</p>
+      <p><code>Django</code> <code>WebSockets</code> <code>JavaScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/oliversimiyu/duah-reactnative-mobile">Duah Wellness App</a></h3>
+      <p>Cross-platform wellness app with a step counter, GPS activity tracking and Bluetooth wearables.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>BLE</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/oliversimiyu/smart-door-system">Smart Door System</a></h3>
+      <p>Recognises a visitor's face, decides whether to open the door, and logs each attempt to Firebase.</p>
+      <p><code>Python</code> <code>OpenCV</code> <code>Firebase</code></p>
+    </td>
+  </tr>
+</table>
 
-[Click here](https://github.com/oliversimiyu?tab=repositories) to view my other projects.
+<p align="center"><a href="https://github.com/oliversimiyu?tab=repositories"><b>See all repositories</b></a></p>
 
-## 🚀 About Me
-I'm a passionate Developer with expertise in building robust web applications. My experience spans:
+## Tech stack
 
-- 🎨 **Frontend:** Crafting responsive and intuitive user interfaces using React, Vue.js, and modern CSS frameworks
-- 💻 **Backend:** Developing scalable server-side applications with Django, Laravel, and Node.js
-- 🔌 **API Development:** Creating and integrating RESTful APIs for seamless data flow
-- 📊 **Database Management:** Working with both SQL (MySQL, PostgreSQL) and NoSQL (MongoDB) databases
-- ☁️ **DevOps:** Experienced in AWS cloud services and Docker containerization
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,cs,ts,js,php,java" height="40" alt="Python, C#, TypeScript, JavaScript, PHP, Java" /> |
+| **Frontend and mobile** | <img src="https://skillicons.dev/icons?i=react,vue,tailwind,bootstrap,flutter" height="40" alt="React, Vue, Tailwind CSS, Bootstrap, Flutter" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet,django,laravel,nodejs,spring" height="40" alt=".NET, Django, Laravel, Node.js, Spring" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase" height="40" alt="PostgreSQL, MySQL, MongoDB, Redis, Firebase" /> |
+| **Cloud and tools** | <img src="https://skillicons.dev/icons?i=azure,aws,docker,githubactions,git,postman" height="40" alt="Azure, AWS, Docker, GitHub Actions, Git, Postman" /> |
 
-Currently focused on creating impactful web applications and expanding my knowledge in machine learning.
-
-## 💻 Programming Languages
-
-```text
-Python       ███████████████░░░   85%
-JavaScript   ██████████████░░░░   80%
-PHP          ████████████░░░░░░   70%
-Java         ███████████░░░░░░░   65%
-HTML/CSS     ███████████████░░░   85%
-SQL          ████████████░░░░░░   70%
-```
-
-### Daily Development Tools & Practices
-- 💻 Code: VS Code, PyCharm, Android Studio
-- 🛠️ Development: Git, GitHub Actions, Docker
-- 📱 Mobile: Android Development (Java)
-- 🗄️ Database: MySQL, PostgreSQL, MongoDB
-- ☁️ Cloud: AWS Services
-- 🔧 Tools: Postman, DBeaver, npm/yarn
-
-## 🛠️ Skills & Technologies
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-
-### Web Technologies
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Material-UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-### Database & Cloud
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-
-## 🌟 Featured Projects
-- [smart-home-automation](https://github.com/oliversimiyu/smart-home-automation) - Python-based smart home automation system
-- [vue-chat-app](https://github.com/oliversimiyu/vue-chat-app) - Real-time chat application built with Vue.js
-- [smart-door-system](https://github.com/oliversimiyu/smart-door-system) - Python-based smart door access control system
-- [portfolio](https://github.com/oliversimiyu/portfolio) - Personal portfolio website built with CSS
-- [AmbulanceBookingApp](https://github.com/oliversimiyu/AmbulanceBookingApp) - An Android application for booking ambulances in case of an emergency
-- [OOP-School-Library-dev](https://github.com/oliversimiyu/OOP-School-Library-dev) - Object-oriented library management system
-
-## 📫 How to Reach Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliver-simiyu-737853271/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oliverwafula2020@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oliversimiyu)
-
-## 🎯 Current Focus
-- Advancing my skills in Django and React development
-- Learning and implementing microservices architecture
-- Contributing to open-source projects
-- Exploring machine learning and AI applications
+<div align="center">
 
 ---
-⭐️ From [oliversimiyu](https://github.com/oliversimiyu)
+
+<a href="https://www.buymeacoffee.com/oliver1350"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" alt="Buy me a coffee" /></a>
+
+![Profile views](https://komarev.com/ghpvc/?username=oliversimiyu&color=1F6F4A&style=flat&label=Profile+views)
+
+</div>
