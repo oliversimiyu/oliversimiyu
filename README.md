@@ -2,7 +2,7 @@
 
 ## Hello Fellow Developers!!
 
-I'm Oliver, a software engineer from Nairobi, Kenya, working at [@Demulla-IT](https://github.com/Demulla-IT). I build web and mobile applications, and much of my public work is around payments, lending and insurance. I enjoy the collaborative, open-source side of development, and I'm here to share what I build and learn from others.
+I'm Oliver, a software engineer from Nairobi, Kenya. I build web and mobile applications, and much of my public work is around payments, lending and insurance. I enjoy the collaborative, open-source side of development, and I'm here to share what I build and learn from others.
 
 Feel free to check out my repositories and connect with me on GitHub. I'm always open to new opportunities and collaborations, so don't hesitate to reach out!
 
