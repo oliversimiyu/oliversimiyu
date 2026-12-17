@@ -16,12 +16,12 @@ I'm exploring machine learning and microservices, and I'm open to collaborations
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/oliversimiyu/pos-system"><img src="assets/pos.svg" width="335" alt="POS System: barcode checkout, stock and reports, with cash, M-Pesa, Airtel Money and card. React and Django." /></a>
-  <a href="https://github.com/oliversimiyu/ussd-service"><img src="assets/ussd.svg" width="335" alt="USSD Insurance: buy cover, pay premiums and submit claims from any phone. C# and ASP.NET Core." /></a>
-  <a href="https://github.com/oliversimiyu/loan-management-system"><img src="assets/loans.svg" width="335" alt="Loan Management: loan records for a microfinance lender. Laravel and Tailwind CSS." /></a>
-  <a href="https://github.com/oliversimiyu/medical-machinelearning"><img src="assets/fraud.svg" width="335" alt="Medical Fraud: graph neural networks compared with simpler models on insurance claims. Python and PyTorch." /></a>
-  <a href="https://github.com/oliversimiyu/support-defmis"><img src="assets/chat.svg" width="335" alt="Support Chat: real-time support with an embeddable widget. Django and WebSockets." /></a>
-  <a href="https://github.com/oliversimiyu/duah-reactnative-mobile"><img src="assets/wellness.svg" width="335" alt="Duah Wellness: step counter, GPS tracking and Bluetooth wearables. React Native and Expo." /></a>
+  <a href="https://github.com/oliversimiyu/pos-system"><img src="assets/pos.svg" width="418" alt="POS System: barcode checkout, stock and reports, with cash, M-Pesa, Airtel Money and card. React and Django." /></a>
+  <a href="https://github.com/oliversimiyu/ussd-service"><img src="assets/ussd.svg" width="418" alt="USSD Insurance: buy cover, pay premiums and submit claims from any phone. C# and ASP.NET Core." /></a>
+  <a href="https://github.com/oliversimiyu/loan-management-system"><img src="assets/loans.svg" width="418" alt="Loan Management: loan records for a microfinance lender. Laravel and Tailwind CSS." /></a>
+  <a href="https://github.com/oliversimiyu/medical-machinelearning"><img src="assets/fraud.svg" width="418" alt="Medical Fraud: graph neural networks compared with simpler models on insurance claims. Python and PyTorch." /></a>
+  <a href="https://github.com/oliversimiyu/support-defmis"><img src="assets/chat.svg" width="418" alt="Support Chat: real-time support with an embeddable widget. Django and WebSockets." /></a>
+  <a href="https://github.com/oliversimiyu/duah-reactnative-mobile"><img src="assets/wellness.svg" width="418" alt="Duah Wellness: step counter, GPS tracking and Bluetooth wearables. React Native and Expo." /></a>
 </p>
 
 <p align="center"><a href="https://github.com/oliversimiyu?tab=repositories">See all repositories</a></p>
@@ -29,8 +29,8 @@ I'm exploring machine learning and microservices, and I'm open to collaborations
 ## Tech stack
 
 <p align="center">
-  <img src="assets/stack-web.svg" width="335" alt="Frontend: Vue, Nuxt, React, Next.js, Pinia, Tailwind CSS. Backend: Laravel, NestJS, Express, Django, ASP.NET Core. Languages: TypeScript, PHP, Python, C#, JavaScript, Dart." />
-  <img src="assets/stack-ops.svg" width="335" alt="Mobile: Flutter, React Native. Data: PostgreSQL, MySQL, Redis, Prisma. Delivery: Docker, GitHub Actions, Azure, Vitest, Git, Postman." />
+  <img src="assets/stack-web.svg" width="418" alt="Frontend: Vue, Nuxt, React, Next.js, Pinia, Tailwind CSS. Backend: Laravel, NestJS, Express, Django, ASP.NET Core. Languages: TypeScript, PHP, Python, C#, JavaScript, Dart." />
+  <img src="assets/stack-ops.svg" width="418" alt="Mobile: Flutter, React Native. Data: PostgreSQL, MySQL, Redis, Prisma. Delivery: Docker, GitHub Actions, Azure, Vitest, Git, Postman." />
 </p>
 
 <p align="center">
