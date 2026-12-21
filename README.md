@@ -19,16 +19,6 @@ Feel free to check out my repositories and connect with me on GitHub. I'm always
 >
 > — Haruki Murakami, Norwegian Wood
 
-## 📊 Project Status
-
-| Project | Issues | Open PRs | Closed PRs |
-|---------|--------|-----------|------------|
-| [pos-system](https://github.com/oliversimiyu/pos-system) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/pos-system) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/pos-system) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/pos-system) |
-| [ussd-service](https://github.com/oliversimiyu/ussd-service) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/ussd-service) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/ussd-service) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/ussd-service) |
-| [loan-management-system](https://github.com/oliversimiyu/loan-management-system) | ![Issues](https://img.shields.io/github/issues/oliversimiyu/loan-management-system) | ![PRs](https://img.shields.io/github/issues-pr/oliversimiyu/loan-management-system) | ![Closed PRs](https://img.shields.io/github/issues-pr-closed/oliversimiyu/loan-management-system) |
-
-[View all my repositories](https://github.com/oliversimiyu?tab=repositories)
-
 ## 🚀 About Me
 I'm a full-stack developer building web and mobile applications. My experience spans:
 
